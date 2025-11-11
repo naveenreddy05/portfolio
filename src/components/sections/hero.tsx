@@ -5,10 +5,9 @@ import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import FloatingIcons from '@/components/icons/floating-icons';
 import { PERSONAL_DETAILS, HERO_SECTION } from '@/lib/data';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Section from '../common/section';
 
-const avatar = PlaceHolderImages.find((img) => img.id === 'avatar');
+const avatarUrl = "https://picsum.photos/seed/1/400/400";
 
 export default function HeroSection() {
   return (
@@ -21,20 +20,18 @@ export default function HeroSection() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.5, ease: 'easeOut' }}
         >
-          {avatar && (
-            <div className="relative w-[300px] h-[300px] md:w-[400px] md:h-[400px]">
-              <div className="absolute inset-0 bg-primary/20 rounded-full blur-3xl"></div>
-              <Image
-                src={avatar.imageUrl}
-                alt={avatar.description}
-                width={400}
-                height={400}
-                priority
-                className="rounded-full object-cover border-4 border-primary/50 shadow-2xl shadow-primary/20"
-                data-ai-hint={avatar.imageHint}
-              />
-            </div>
-          )}
+          <div className="relative w-[300px] h-[300px] md:w-[400px] md:h-[400px]">
+            <div className="absolute inset-0 bg-primary/20 rounded-full blur-3xl"></div>
+            <Image
+              src={avatarUrl}
+              alt="Naveen Reddy"
+              width={400}
+              height={400}
+              priority
+              className="rounded-full object-cover border-4 border-primary/50 shadow-2xl shadow-primary/20"
+              data-ai-hint="profile avatar"
+            />
+          </div>
         </motion.div>
         <motion.div
           className="text-center md:text-left"
