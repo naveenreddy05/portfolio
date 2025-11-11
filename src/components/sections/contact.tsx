@@ -1,3 +1,5 @@
+'use client';
+
 import Section, { SectionTitle } from '@/components/common/section';
 import { Button } from '@/components/ui/button';
 import { CONTACT_SECTION, PERSONAL_DETAILS } from '@/lib/data';
