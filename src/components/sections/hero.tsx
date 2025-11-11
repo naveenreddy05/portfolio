@@ -7,7 +7,7 @@ import FloatingIcons from '@/components/icons/floating-icons';
 import { PERSONAL_DETAILS, HERO_SECTION } from '@/lib/data';
 import Section from '../common/section';
 
-const avatarUrl = "https://picsum.photos/seed/1/400/400";
+const avatarUrl = "/profile.jpeg";
 
 export default function HeroSection() {
   return (
